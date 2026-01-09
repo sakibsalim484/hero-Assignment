@@ -66,16 +66,11 @@ cursor:pointer;
     display:flex;
     align-items:center;
     justify-content:center;
-    position:relative;
-    overflow:hidden;
 }
-
 
 .hero-content{
     max-width:800px;
-    margin:0 auto;
-    position:relative;
-    z-index:2;
+    margin:0 auto; 
 }
 
 .badge{
@@ -418,6 +413,7 @@ cursor:pointer;
 .social-icons a:hover{
     background-color:rgba(48,184,104,0.3);
 }
+
 
 .footer-divider{
     height:1px;
